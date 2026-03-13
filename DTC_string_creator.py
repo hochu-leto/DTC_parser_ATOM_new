@@ -206,7 +206,6 @@ def check_file_name(f_location: str) -> str:
             ecu_file_name = e_name.strip(' ')
             break
     ecu_file_name += '.xml'
-    ecu_file_name = XML_FOLDER + '\\' + ecu_file_name
     return ecu_file_name
 
 def get_list_from_folder():
